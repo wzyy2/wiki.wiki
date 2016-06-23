@@ -1,6 +1,7 @@
-在linaro-alip-jessie下使用qt
+# 在linaro-alip-jessie下使用qt
 
 因为jessie下qt是5.31的版本，这个版本没有一些需要的模组，所以需要升级到5.61。
+
 因为debian目前的testing上qt是5.61版本，所以可以直接用testing上的包
 
 在/etc/apt/sources.list里加入testing仓库
@@ -42,7 +43,9 @@
 `qtmultimedia5-examples`
 
 需要其他的qt包的话可以先在debian源里找一找有没有 用-t testing选项安装上
+
 如果要用到的模块在源里没有的话，比如qtwebengine，就需要下载qt-everywhere-opensource-src-5.6.1源码包
+
 进入需要的模块目录下
 `qmake`
 `make`
