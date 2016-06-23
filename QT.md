@@ -5,11 +5,13 @@
 因为debian目前的testing上qt是5.61版本，所以可以直接用testing上的包
 
 在/etc/apt/sources.list里加入testing仓库
+
 `deb     http://ftp.de.debian.org/debian/    testing main contrib non-free`
 `deb-src http://ftp.de.debian.org/debian/    testing main contrib non-free`
 `deb     http://security.debian.org/         testing/updates  main contrib non-free`
 
 在/etc/apt/preferences.d/linaro-default-pins.pref里加入优先级设置
+
 `Package: *`
 `Pin: release a=jessie`
 `Pin-Priority: 400`
@@ -19,6 +21,7 @@
 `Pin-Priority: 200`
 
 更新和安装必要的软件包
+
 `apt-get update`
 
 `apt-get -y -t testing install  \`
